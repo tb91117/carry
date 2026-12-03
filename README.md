@@ -2,6 +2,8 @@
 
 **Get paid the funding, not the price.**
 
+**Live demo:** https://carry-sand.vercel.app/
+
 Carry is a funding-rate scanner for [Phoenix](https://phoenix.trade) perpetuals on Solana.
 For every Phoenix market it finds the same asset on Binance, Bybit, OKX, Bitget, Hyperliquid
 and Pacifica (via the CoinGecko API), and works out the **delta-neutral carry**: hold one side on
