@@ -11,3 +11,6 @@ npm-debug.log*
 *.tsbuildinfo
 next-env.d.ts
 .screenshot-profile/
+
+# local service files
+/.local/
