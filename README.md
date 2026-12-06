@@ -91,6 +91,8 @@ All server-side, in [`src/lib/coingecko.ts`](src/lib/coingecko.ts). The key neve
   - The other leg is an estimate from that venue's current rate, because CoinGecko has no funding history.
   - Price P&L uses both venues' live prices.
 
+![Paper portfolio: three trades opened through the app and held for 3.5 days](docs/screenshots/portfolio.png)
+
 **Not financial advice.** Funding changes every hour, spreads close, and each leg can be liquidated
 if the price moves far enough against it. Carry is a planning and paper-trading tool; it places no orders.
 
