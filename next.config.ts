@@ -12,6 +12,10 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // The demo video page is the static file public/demo.html; /demo (and /demo/) lead there too.
+  async redirects() {
+    return [{ source: "/demo", destination: "/demo.html", permanent: false }];
+  },
 };
 
 export default nextConfig;
